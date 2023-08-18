@@ -1,0 +1,1 @@
+![Logo](https://github.com/Xzonn/ParanormasightChsLocalization/raw/master/images/titlelogo_jp_full.png)
